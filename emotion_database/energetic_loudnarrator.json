@@ -1,0 +1,19 @@
+{
+  "name": "loudnarrator",
+  "category": "energetic",
+  "source": "loudnarrator.wav",
+  "prosody": {
+    "pitch_mean": 283.8860778808594,
+    "pitch_variation": 128.5851287841797,
+    "pitch_range": 523.2517700195312,
+    "energy_level": 0.1804264485836029,
+    "energy_variation": 0.06627921015024185,
+    "energy_peaks": 143,
+    "tempo": 123.046875,
+    "avg_pause_duration": 0.0,
+    "total_pauses": 0
+  },
+  "sample_text": " Everybody got confused when this Brazilian athlete was forced to jump with the wrong equipment because during the 2008 Olympic pole vaulting final in Beijing, everyone was eager to see if somebody could challenge the World No. 1 pole vaulter, Russia's Yelena Esenbajeva, and many people thought Brazil's Fabiana Murr was one of the favorites to challenge her title. But after Murr easily cleared her first jump, something unexpected happened as she couldn't find her pole for the next height. You se",
+  "word_count": 207,
+  "duration": 51.82
+}

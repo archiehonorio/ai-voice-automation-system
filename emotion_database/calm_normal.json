@@ -1,0 +1,19 @@
+{
+  "name": "normal",
+  "category": "calm",
+  "source": "normal.wav",
+  "prosody": {
+    "pitch_mean": 229.90647888183594,
+    "pitch_variation": 149.06405639648438,
+    "pitch_range": 527.033447265625,
+    "energy_level": 0.09190656244754791,
+    "energy_variation": 0.051142532378435135,
+    "energy_peaks": 46,
+    "tempo": 103.359375,
+    "avg_pause_duration": 0.0,
+    "total_pauses": 0
+  },
+  "sample_text": " There was one creator who grew a million subscribers in one month just posting shorts. And one of the things he discovered was open with you, like you need to see. You won't believe this. Another one is this guy. This guy created clothes that grow with you and you're telling a story and you're just pulling them right into it. It's a condensed perfect video formula.",
+  "word_count": 67,
+  "duration": 21.3
+}

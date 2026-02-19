@@ -1,0 +1,19 @@
+{
+  "name": "worried",
+  "category": "dramatic",
+  "source": "worried.wav",
+  "prosody": {
+    "pitch_mean": 194.36361694335938,
+    "pitch_variation": 71.01798248291016,
+    "pitch_range": 526.4525756835938,
+    "energy_level": 0.06412003189325333,
+    "energy_variation": 0.02433178201317787,
+    "energy_peaks": 108,
+    "tempo": 103.359375,
+    "avg_pause_duration": 0.0,
+    "total_pauses": 0
+  },
+  "sample_text": " Have you ever wondered what happens to the ice after a hockey season ends? Because although it looks permanent, it's designed to be completely dismantled, starting by shutting down the cooling system buried beneath the rink, which has nearly 13 miles of pipes running through the concrete, all carrying coolant that keeps the ice frozen. And once those pipes are turned off, the ice immediately starts to melt from the bottom up. But to speed up the process, workers drive the zamboni across the sur",
+  "word_count": 180,
+  "duration": 52.38
+}

@@ -1,0 +1,19 @@
+{
+  "name": "neutral1",
+  "category": "calm",
+  "source": "neutral1.wav",
+  "prosody": {
+    "pitch_mean": 200.65394592285156,
+    "pitch_variation": 147.13018798828125,
+    "pitch_range": 526.0928344726562,
+    "energy_level": 0.032041870057582855,
+    "energy_variation": 0.031649090349674225,
+    "energy_peaks": 44,
+    "tempo": 123.046875,
+    "avg_pause_duration": 0.6907936507936507,
+    "total_pauses": 16
+  },
+  "sample_text": " Okay, she's looking good. She's looking really good so far. Alright, let's take a look in her eyes. That's an infected cell. I got some really good news for you, okay? Um, yeah, I didn't find anything. I mean, your eyes are extremely healthy. You're gonna be going to the survivor block today. Yeah, I'm super excited for you too, okay? You head on down there. Alright, survivor's block is getting a good one today. Enjoy it. Listen, it's the best way she's not going to expect it coming. The last t",
+  "word_count": 99,
+  "duration": 38.46
+}

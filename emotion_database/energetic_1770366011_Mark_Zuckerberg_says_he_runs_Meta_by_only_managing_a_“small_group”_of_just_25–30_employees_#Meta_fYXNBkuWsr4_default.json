@@ -1,0 +1,19 @@
+{
+  "name": "1770366011_Mark_Zuckerberg_says_he_runs_Meta_by_only_managing_a_\u201csmall_group\u201d_of_just_25\u201330_employees_#Meta_fYXNBkuWsr4_default",
+  "category": "energetic",
+  "source": "1770366011_Mark Zuckerberg says he runs Meta by only managing a \u201csmall group\u201d of just 25\u201330 employees #Meta_fYXNBkuWsr4_default.wav",
+  "prosody": {
+    "pitch_mean": 352.49224853515625,
+    "pitch_variation": 134.50022888183594,
+    "pitch_range": 493.7083435058594,
+    "energy_level": 0.06615839153528214,
+    "energy_variation": 0.0383981354534626,
+    "energy_peaks": 95,
+    "tempo": 112.34714673913044,
+    "avg_pause_duration": 0.1786150357578929,
+    "total_pauses": 13
+  },
+  "sample_text": " I think if you're going to report to me, you need to be able to manage yourself. But I believe that for the rest of the company, management is kind of important, and it's an important way that people grow. I want to have sort of the largest group that I think can basically have context on every single thing that's happening across the company, so that way they can go do as much as possible. And so that's why I have this group that I sort of ironically call small group, but it's like 25 to 30 pe",
+  "word_count": 148,
+  "duration": 41.86
+}

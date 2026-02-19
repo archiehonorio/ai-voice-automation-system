@@ -1,0 +1,19 @@
+{
+  "name": "hyper",
+  "category": "energetic",
+  "source": "hyper.wav",
+  "prosody": {
+    "pitch_mean": 311.4657287597656,
+    "pitch_variation": 157.5167694091797,
+    "pitch_range": 527.447021484375,
+    "energy_level": 0.06562524288892746,
+    "energy_variation": 0.05449466407299042,
+    "energy_peaks": 874,
+    "tempo": 112.34714673913044,
+    "avg_pause_duration": 0.3488331117887768,
+    "total_pauses": 261
+  },
+  "sample_text": " Somebody yell at a suggestion. Cliff with the big red dog, dude. He probably had a massive red rock, and we're all thinking it, huh? And if I was a kid, I would slide that thing like a slide. All right, next one before bloody reality. This set already got demonetized. You notice how Jeremiah is smart. He says, frick, and I'm like, fuck all that, dude, okay? I'm trying to get in with Tim Dillon crowd, you know? You're fucking pussy's. Where is Joe Rookanette? Yeah. Yeah, I played in the back of ",
+  "word_count": 1552,
+  "duration": 587.84
+}

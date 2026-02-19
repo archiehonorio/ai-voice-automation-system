@@ -1,0 +1,19 @@
+{
+  "name": "Happy",
+  "category": "energetic",
+  "source": "Happy.wav",
+  "prosody": {
+    "pitch_mean": 196.47283935546875,
+    "pitch_variation": 96.0269546508789,
+    "pitch_range": 526.3265991210938,
+    "energy_level": 0.14869388937950134,
+    "energy_variation": 0.06316183507442474,
+    "energy_peaks": 81,
+    "tempo": 129.19921875,
+    "avg_pause_duration": 0.0,
+    "total_pauses": 0
+  },
+  "sample_text": " If you tripped while stepping on to a patternoster elevator, you might think you would get crushed to death between the floors, or fall straight into the elevator shaft. But most of these lifts have movable flaps between the edges of the car and the landing. So even if you tripped and got stuck, the flaps would just give way, letting you climb out safely. And the panels in between each car would stop you from sliding through the gaps. But modern safety laws are way stricter now, meaning you act",
+  "word_count": 97,
+  "duration": 34.12
+}

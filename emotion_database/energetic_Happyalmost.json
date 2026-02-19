@@ -1,0 +1,19 @@
+{
+  "name": "Happyalmost",
+  "category": "energetic",
+  "source": "Happyalmost.wav",
+  "prosody": {
+    "pitch_mean": 285.1431884765625,
+    "pitch_variation": 120.32173156738281,
+    "pitch_range": 510.3935546875,
+    "energy_level": 0.07093067467212677,
+    "energy_variation": 0.07089872658252716,
+    "energy_peaks": 114,
+    "tempo": 95.703125,
+    "avg_pause_duration": 0.722306446388079,
+    "total_pauses": 28
+  },
+  "sample_text": " You will be in room 237 and you have free Wi-Fi there. Also, from 6 a.m. to 10 a.m. every morning there's a free continental breakfast. Ooh! Continental breakfast. Yes, from 6 a.m. to 10 a.m. So it's continental down? Very good. The gar\u00e7on. A one admission for the continental breakfast. You can just help yourself, sir. Oh, interesting. European style. When in Rome. The forbidden fruit. Ooh! Well, aren't you a tiny plum? Well, la-di-da! Paper and everything. And who are you, my little friend? No",
+  "word_count": 113,
+  "duration": 90.06
+}
